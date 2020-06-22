@@ -26,8 +26,14 @@ Keep in mind that the data the app will show one boot, is the same as in next.do
 
 ### Images
 
-Copy all files except `next_donalo_backup.sql` into `public/system/`. So if you
-extract the files in `~/Downloads/next_donalo_backup/` (you can do this by using the Extract Here option when right-clicking on the icon) you can copy them by running:
+Copy all files except `next_donalo_backup.sql` into `public/system/`. You can do so by first running:
+
+```
+$ mkdir ~/Downloads/next_donalo_backup/
+$ tar xvzf ~/Downloads/next_donalo_backup.tar.gz -C ~/Downloads/next_donalo_backup/
+```
+
+With the files extracted you can copy the assets into the app running:
 
 ```
 cp -R ~/Downloads/next_donalo_backup/. public/system/.
