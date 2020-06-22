@@ -6,35 +6,40 @@ Download the [backup](https://coopdevs.maadix.org/nextcloud/index.php/s/aXCQdNsp
 
 ## How to restore the backup
 
-First extract all files into a known location in your system. Preferably, `~/Downloads`.
-
-### Database
-
-Copy the `next_donalo_backup.sql` file and import it executing
-
-```
-$ docker-compose up
-```
-
-And now from a new terminal
-
-```
-$ docker-compose exec -T mysql mysql -u root -psecret < next_donalo_backup.sql
-```
-
-Keep in mind that the data the app will show one boot, is the same as in next.donalo.org. That includes user accounts so you'll need to login as you do on that host.
-
-### Images
-
-Copy all files except `next_donalo_backup.sql` into `public/system/`. You can do so by first running:
+First extract all files into a known location in your system. You can do so by running:
 
 ```
 $ mkdir ~/Downloads/next_donalo_backup/
 $ tar xvzf ~/Downloads/next_donalo_backup.tar.gz -C ~/Downloads/next_donalo_backup/
 ```
+Note that all commands in this page assume your current directory is the app's root folder.
 
-With the files extracted you can copy the assets into the app running:
+### Database
+
+Now, to restore the backup execute:
 
 ```
-cp -R ~/Downloads/next_donalo_backup/. public/system/.
+$ docker-compose up
+```
+
+And from a **new** terminal:
+
+```
+$ docker-compose exec -T mysql mysql -u root -psecret < ~/Downloads/next_donalo_backup/next_donalo_backup.sql
+```
+
+Keep in mind that the data the app will show one boot is the same as in next.donalo.org. That includes user accounts so you'll need to login as you do on that host. You'll find it all in Bitwarden as usual.
+
+### Images
+
+Now you need to copy all files except `next_donalo_backup.sql` into `public/system/`. With the files extracted you can copy the assets into the app running:
+
+```
+$ cp -R ~/Downloads/next_donalo_backup/. public/system/.
+```
+
+and now simply get rid of the DB dump:
+
+```
+$ rm public/system/next_donalo_backup.sql
 ```
