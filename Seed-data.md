@@ -28,4 +28,4 @@ Keep in mind that the data the app will show one boot, is the same as in next.do
 
 Copy all files except `next_donalo_backup.sql` into `public/system/`. So if you
 extract the files in `~/Downloads/next_donalo_backup/` (you can do this by using the Extract Here option when right-clicking on the icon) you can copy them by running `cp -R
-~/Desktop/backup/. public/system/.`.
+~/Desktop/next_donalo_backup/. public/system/.`.
