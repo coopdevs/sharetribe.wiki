@@ -2,7 +2,7 @@ At Donalo we have adopted a good-enough mechanism to override some of the transl
 
 This approach relies on Sharetribe's community translations feature where each community can have its own custom translations. That fits Donalo because it is itself a community in a Sharetribe installation. We just provided the means to make it a bit easier for non-devs to manage these overrides through a rake task included in Donalo's Rails engine, https://github.com/coopdevs/sharetribe/tree/master/engines/donalo.
 
-More details in the pull request that introduced the feature: https://github.com/coopdevs/sharetribe/pull/39.
+More details in the pull request that introduced the feature: https://github.com/coopdevs/sharetribe/pull/39. Additionally, you can check the whole investigation and team discussion in its [Trello card](https://trello.com/c/V3FWQVJw/10-traduccions). Note that this requires access to Coopdevs' Trello boards.
 
 ## Adding a custom translation
 
