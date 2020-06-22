@@ -22,6 +22,8 @@ And now from a new terminal
 $ docker-compose exec -T mysql mysql -u root -psecret < next_donalo_backup.sql
 ```
 
+Keep in mind that the data the app will show one boot, is the same as in next.donalo.org. That includes user accounts so you'll need to login as you do on that host.
+
 ### Images
 
 Copy all files except `next_donalo_backup.sql` into `public/system/`. So if you
