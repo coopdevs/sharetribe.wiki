@@ -1,3 +1,3 @@
-This wiki contains the extra bits that were customized on top of a forked vanilla Sharetribe to fit Donalo's needs. You have a detailed explanation for each of these in the pages listed in this wiki's sidebar.
+This wiki contains the extra bits that were customized on top of a forked vanilla Sharetribe to fit Donalo's needs. You have a detailed explanation for some of these in the pages listed in this wiki's sidebar. Alternatively, you can check the patches we applied in [engines/donalo/lib/donalo/engine.rb](https://github.com/coopdevs/sharetribe/blob/master/engines/donalo/lib/donalo/engine.rb).
 
 Note that Donalo's setup has other configurations not related to Sharetribe but required for its functioning. You'll find them in the [wiki](https://github.com/coopdevs/donalo/wiki) of the provisioning repository.
