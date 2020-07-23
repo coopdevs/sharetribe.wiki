@@ -2,5 +2,5 @@ In https://github.com/coopdevs/sharetribe/pull/62 we introduced a database view 
 
 Database views are implemented within the app using https://github.com/scenic-views/scenic. Check out its README to find out how to add or modify them.
 
-**warning** as stated in https://github.com/coopdevs/sharetribe/pull/76, the DEFINER statement doesn't work in production as the user doesn't match the one in development.
+:warning: **warning** as stated in https://github.com/coopdevs/sharetribe/pull/76, the DEFINER statement doesn't work in production as the user doesn't match the one in development.
 
