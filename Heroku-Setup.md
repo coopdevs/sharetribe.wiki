@@ -1,5 +1,11 @@
 Although setting up a Rails in on Heroku is rather straightforward, given Sharetribe runs on MySQL there are some extra steps to take.
 
+Things not covered in this guide:
+
+* Setting up object storage (Backblaze)
+* Configuring Sphinx. It does not work out of the box in Heroku.
+* Configuring Stripe. Although it'll be enabled you'll need to provide its API keys from Sharetribe's admin dashboard.
+
 ## Initial setup
 
 ### App creation
